@@ -1,0 +1,18 @@
+{
+  "name": "ai-interview-avatar-system",
+  "version": "1.0.0",
+  "description": "AI Interview Preparation System with Performance Analysis and 3D Speaking AI Avatar",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "ai-interview",
+    "3d-avatar",
+    "threejs",
+    "speech-synthesis",
+    "performance-analysis"
+  ],
+  "license": "MIT"
+}
